@@ -37,6 +37,8 @@ brew "glab"
 brew "http-server"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
 # Simple terminal UI for git commands
 brew "lazygit"
 # Run a Kubernetes cluster locally
